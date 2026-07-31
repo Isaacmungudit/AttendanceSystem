@@ -69,6 +69,10 @@ function render_flash() {
     }
     $flash = $_SESSION['flash'];
     unset($_SESSION['flash']);
-    $class = $flash['type'] === 'error' ? 'alert-error' : 'alert-success';
-    echo '<div class="alert ' . $class . '">' . h($flash['message']) . '</div>';
+    $class = $flash['type'] === 'error' ? 'alert-danger' : 'alert-success';
+    echo '<div class="alert ' . $class . ' alert-dismissible fade show" role="alert">'
+        . h($flash['message'])
+        . '<button type="button" class="close" data-dismiss="alert" aria-label="Close">'
+        . '<span aria-hidden="true">&times;</span>'
+        . '</button></div>';
 }

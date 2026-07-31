@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /AttendanceSystem/public/
+
+# Serve real files and folders directly
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]
+
+# Send common HTTP errors to the front controller
+ErrorDocument 403 /AttendanceSystem/public/index.php?error=403
+ErrorDocument 404 /AttendanceSystem/public/index.php?error=404

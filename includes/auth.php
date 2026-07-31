@@ -16,7 +16,7 @@ function is_logged_in() {
 /** Send an unauthenticated user back to the login page. */
 function require_login() {
     if (!is_logged_in()) {
-        header('Location: /AttendanceSystem/index.php');
+        header('Location: /AttendanceSystem/');
         exit;
     }
 }
@@ -25,12 +25,12 @@ function require_login() {
  * Only allow the given role(s) to view this page.
  * Usage: require_role('admin');  or  require_role(['admin','supervisor']);
  */
-function require_role($roles) {
+function require_role($allowed_roles) {
     require_login();
-    if (!is_array($roles)) {
-        $roles = [$roles];
+    if (!is_array($allowed_roles)) {
+        $allowed_roles = [$allowed_roles];
     }
-    if (!in_array($_SESSION['role'], $roles, true)) {
+    if (!in_array($_SESSION['role'], $allowed_roles, true)) {
         http_response_code(403);
         die('Access denied: you do not have permission to view this page.');
     }
@@ -40,13 +40,13 @@ function require_role($roles) {
 function redirect_to_dashboard() {
     switch ($_SESSION['role']) {
         case 'admin':
-            header('Location: /AttendanceSystem/admin/dashboard.php');
+            header('Location: /AttendanceSystem/views/admin/dashboard.php');
             break;
         case 'supervisor':
-            header('Location: /AttendanceSystem/supervisor/dashboard.php');
+            header('Location: /AttendanceSystem/views/supervisor/dashboard.php');
             break;
         default:
-            header('Location: /AttendanceSystem/employee/dashboard.php');
+            header('Location: /AttendanceSystem/views/employee/dashboard.php');
     }
     exit;
 }

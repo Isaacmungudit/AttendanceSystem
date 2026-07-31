@@ -1,0 +1,15 @@
+{
+    "name": "junior_devs/final",
+    "description": "ATTENDANCE SYSTEM",
+    "authors": [
+        {
+            "name": "Mungu-Dit Isaac, Mugeni Austine"
+        }
+    ],
+    "autoload": {
+        "files": [
+            "includes/auth.php",
+            "includes/functions.php"
+        ]
+    }
+}

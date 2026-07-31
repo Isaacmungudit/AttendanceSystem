@@ -1,0 +1,71 @@
+.main-header {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.main-sidebar {
+    background: #172033;
+}
+
+.main-sidebar .brand-link {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active,
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link {
+    border-radius: 6px;
+    margin: 2px 8px;
+}
+
+.nav-sidebar .nav-header {
+    color: #94a3b8;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.75rem 1rem 0.35rem;
+}
+
+.content-wrapper {
+    background: #f3f6fb;
+}
+
+.card {
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 0.25rem 0.8rem rgba(15, 23, 42, 0.05);
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.small-box {
+    border-radius: 8px;
+    box-shadow: 0 0.35rem 1rem rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.small-box h3 {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.small-box .icon {
+    top: 8px;
+}
+
+.small-box .small-box-footer {
+    font-weight: 700;
+}
+
+.table thead th {
+    border-bottom-width: 1px;
+}
+
+.login-card-body,
+.register-card-body {
+    box-shadow: 0 0.75rem 2rem rgba(15, 23, 42, 0.12);
+}

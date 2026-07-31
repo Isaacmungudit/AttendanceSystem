@@ -28,7 +28,7 @@ CREATE TABLE departments (
 -- ---------------------------------------------------
 -- EMPLOYEE_IDENTIFIERS: pre-issued unique staff IDs.
 -- An admin creates a row here BEFORE the person exists as a system user.
--- Self-registration checks this table first — no matching, unused ID
+-- Self-registration checks this table first; no matching, unused ID
 -- means no account, which is what keeps outsiders out.
 -- ---------------------------------------------------
 CREATE TABLE employee_identifiers (
@@ -84,7 +84,7 @@ CREATE TABLE work_sites (
 ) ENGINE=InnoDB;
 
 -- ---------------------------------------------------
--- ATTENDANCE: one row per work session (the "shift"). Holds status only —
+-- ATTENDANCE: one row per work session (the "shift"). Holds status only;
 -- no GPS/time columns here, those belong to attendance_events below.
 -- ---------------------------------------------------
 CREATE TABLE attendance (
@@ -102,7 +102,7 @@ CREATE TABLE attendance (
 -- ATTENDANCE_EVENTS: the actual GPS-stamped check-in / check-out moments.
 -- Separated out so GPS data has one clear home and the model can grow
 -- (e.g. breaks) without reshaping the attendance table.
--- Visible only to admin/supervisor — enforced in PHP, not in the schema.
+-- Visible only to admin/supervisor; enforced in PHP, not in the schema.
 -- ---------------------------------------------------
 CREATE TABLE attendance_events (
     id INT AUTO_INCREMENT PRIMARY KEY,
